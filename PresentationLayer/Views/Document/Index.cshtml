@@ -1,0 +1,42 @@
+@model IEnumerable<DataAccessLayer.Entities.Document>
+
+@{
+    ViewData["Title"] = "Document List";
+}
+
+<h2>Khóa học / Quản lý tài liệu đã Index</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+<p>
+    <a asp-action="Upload" class="btn btn-primary">Upload New Document</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>File Name</th>
+            <th>Subject / Chapter</th>
+            <th>Upload Date</th>
+            <th>Download</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.FileName</td>
+                <td>@item.Subject</td>
+                <td>@item.UploadDate</td>
+                <td>
+                    <a href="@item.FilePath" class="btn btn-sm btn-info" target="_blank">View File</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

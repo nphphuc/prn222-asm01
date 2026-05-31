@@ -1,0 +1,15 @@
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\bin\Debug\net8.0\ServiceLayer.deps.json
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\bin\Debug\net8.0\ServiceLayer.dll
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\bin\Debug\net8.0\ServiceLayer.pdb
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\bin\Debug\net8.0\DataAccessLayer.dll
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.csproj.AssemblyReference.cache
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.AssemblyInfoInputs.cache
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.AssemblyInfo.cs
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.csproj.CoreCompileInputs.cache
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceL.3037F684.Up2Date
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.dll
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\refint\ServiceLayer.dll
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ServiceLayer.pdb
+E:\FPTU\s7\topic-on-dotnet\PRN222\Assignment1\ServiceLayer\obj\Debug\net8.0\ref\ServiceLayer.dll

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|e:\\fptu\\s7\\topic-on-dotnet\\prn222\\assignment1\\presentationlayer\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB19ACB-7AF2-4400-96ED-4198C20E6BBC}|DataAccessLayer\\DataAccessLayer.csproj|e:\\fptu\\s7\\topic-on-dotnet\\prn222\\assignment1\\dataaccesslayer\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB19ACB-7AF2-4400-96ED-4198C20E6BBC}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|e:\\fptu\\s7\\topic-on-dotnet\\prn222\\assignment1\\presentationlayer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|e:\\fptu\\s7\\topic-on-dotnet\\prn222\\assignment1\\presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C47D5902-A0B8-4667-B284-6458422B4A5F}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47F4D32-4BB8-4151-8E7A-CD2545D7A97D}|ServiceLayer\\ServiceLayer.csproj|e:\\fptu\\s7\\topic-on-dotnet\\prn222\\assignment1\\servicelayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47F4D32-4BB8-4151-8E7A-CD2545D7A97D}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PresentationLayer\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:09:35.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:16:32.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\appsettings.json",
+              "ToolTip": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\PresentationLayer\\appsettings.json",
+              "RelativeToolTip": "PresentationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T09:14:13.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\ServiceLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Class1.cs",
+              "ToolTip": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\ServiceLayer\\Class1.cs",
+              "RelativeToolTip": "ServiceLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:33:55.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\DataAccessLayer\\DBContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DBContext.cs",
+              "ToolTip": "E:\\FPTU\\s7\\topic-on-dotnet\\PRN222\\Assignment1\\DataAccessLayer\\DBContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\DBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:33:33.914Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
